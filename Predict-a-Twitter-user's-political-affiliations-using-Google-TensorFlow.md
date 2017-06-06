@@ -16,3 +16,7 @@
 > Need to look at some continuous integration/scripting to make this one process/command?
 
 ## Possible applications...
+
+Django
+
+https://stackoverflow.com/questions/15959936/how-can-i-run-my-python-script-from-within-a-web-browser-and-process-the-results
