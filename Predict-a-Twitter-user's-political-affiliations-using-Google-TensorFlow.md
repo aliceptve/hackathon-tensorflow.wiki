@@ -3,20 +3,27 @@
 * Collect tweets from Labour and Conservative MPs 
 * Train a neural network to recognise differences in the vocabulary used
 * Test on an independent subset of the tweets and quantify our prediction accuracy
-* Possibly extend to predict a Twitter user's affiliation based only on their tweets
+* Extend to predict a Twitter user's political affiliation based only on their last 200 tweets
 
-## (Potential) overall workflow of project
+## Overall design of project
+
+### Training
+
+* Input: ~100,000 tweets from Labour and Conservative MPs
+* Process tweets as sequences of words, words are then indexed to a vocabulary (~45,000 words)
+* Each tweet is labelled as 'Labour' or 'Conservative'
+* CNN trained to differentiate between the two 'sentiments'
+
+### Application
 
 * Input: Twitter user's handle
 * Process: 
-    * Download all user's tweets to .csv file
+    * Download all user's tweets 
     * Apply trained neural network
-* Output: Likelihood of each affiliation + error
+* Output: Conservative-ness and Labour-ness
 
-> Need to look at some continuous integration/scripting to make this one process/command?
+## Possible extensions
 
-## Possible applications...
-
-Django
-
-https://stackoverflow.com/questions/15959936/how-can-i-run-my-python-script-from-within-a-web-browser-and-process-the-results
+* Add more party affiliations/'sentiments'
+* Include timing/geographic information
+* ...
