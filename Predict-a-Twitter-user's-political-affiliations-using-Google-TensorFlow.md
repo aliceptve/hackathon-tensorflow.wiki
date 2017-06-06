@@ -18,7 +18,7 @@
 
 * Input: Twitter user's handle
 * Process: 
-    * Download all user's tweets 
+    * Download 200 of user's tweets 
     * Apply trained neural network
 * Output: Conservative-ness and Labour-ness
 
